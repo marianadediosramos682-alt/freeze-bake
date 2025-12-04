@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dulce Nieve – Experiencia Rosa</title>
+    <link rel="stylesheet" href="freeze&bake.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">
+            <img src="logo3.png" alt="Freeze & Bake">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#testimonios">Opiniones</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+        <h1>Un Mundo de combinaciones</h1>
+        <p>Los mejores sándwiches de nieve, galletas y nieves.</p>
+        <button id="btnPromo" onclick="window.location.href='promocion.html'">Ver Promoción del Día</button>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section id="productos" class="productos">
+        <h2>Nuestros Productos</h2>
+        <div class="grid">
+
+            <div class="card">
+                <div class="img img1"></div>
+                <h3>Sándwiches de Nieve</h3>
+                <p>Suaves, frescos y con sabores irresistibles.</p>
+                <button onclick="location.href='compra.html'">Comprar</button>
+            </div>
+
+            <div class="card">
+                <div class="img img2"></div>
+                <h3>Galletas</h3>
+                <p>Crujientes, dulces y hechas con amor.</p>
+                <button onclick="location.href='compra.html'">Comprar</button>
+            </div>
+
+            <div class="card">
+                <div class="img img3"></div>
+                <h3>Nieve</h3>
+                <p>Refrescante y elaborada con ingredientes naturales.</p>
+                <button onclick="location.href='compra.html'">Comprar</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section id="testimonios" class="testimonios">
+        <h2>Opiniones de Nuestros Clientes</h2>
+
+        <div class="test-grid">
+            <div class="test-card">
+                <p>"Las mejores nieves que he probado en mi vida. ¡100% recomendadas!"</p>
+                <h4>— Sofía</h4>
+            </div>
+
+            <div class="test-card">
+                <p>"El sándwich de nieve de fresa es mi favorito. Siempre regreso por más."</p>
+                <h4>— Daniela</h4>
+            </div>
+
+            <div class="test-card">
+                <p>"La atención, el diseño, el sabor… todo es perfecto."</p>
+                <h4>— Mariana</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contacto">
+        <h2>Contáctanos</h2>
+
+        <form class="formulario">
+            <input type="text" placeholder="Tu nombre" required>
+            <input type="email" placeholder="Tu correo" required>
+            <textarea placeholder="Mensaje" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Freeze & bake – Todos los derechos reservados</p>
+    </footer>
+
+    <script src="freeze&bake.js"></script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+body {
+    background: #ffe6f2;
+    color: #4a0036;
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.navbar {
+    height: 80px;
+    background: #ff99cc;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 99;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 1.6rem;
+    color: white;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 120px;
+    height: auto;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #ffe6f7;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: linear-gradient(135deg, #ff80bf, #ffb3d9);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    padding-top: 100px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 1.3rem;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 35px;
+    background: #ff4da6;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e60073;
+    transform: scale(1.05);
+}
+
+/* PRODUCTOS */
+.productos {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    width: 270px;
+    border-radius: 15px;
+    padding-bottom: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.img {
+    height: 150px;
+    background-size: cover;
+    border-radius: 15px 15px 0 0;
+}
+
+.img1 { background-image: url("sandwich.png"); }
+.img2 { background-image: url("galletas.jpg"); }
+.img3 { background-image: url("nieve.jpg"); }
+
+.card h3 {
+    margin: 15px 0 5px;
+}
+
+/* TESTIMONIOS */
+.testimonios {
+    padding: 70px 20px;
+    text-align: center;
+    background: #ffd1e8;
+}
+
+.test-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.test-card {
+    background: white;
+    width: 280px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    font-style: italic;
+}
+
+/* CONTACTO */
+.contacto {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.formulario {
+    width: 100%;
+    max-width: 350px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.formulario input,
+.formulario textarea {
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid #ff99cc;
+}
+
+.formulario button {
+    background: #ff4da6;
+}
+
+/* FOOTER */
+footer {
+    background: #ff99cc;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* ANIMACIONES */
+@keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* RESPONSIVE DESIGN */
+/* Tablets y pantallas medianas */
+@media (max-width: 900px) {
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+    .navbar {
+        padding: 10px 20px;
+    }
+
+    .logo {
+        font-size: 1.3rem;
+    }
+
+    nav ul {
+        gap: 10px;
+        font-size: 0.9rem;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .test-grid {
+        flex-direction: column;
+    }
+}
